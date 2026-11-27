@@ -1,0 +1,54 @@
+:is(html.shorts-blocked, body.shorts-blocked) [data-shorts-blocker-hidden] {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+:is(html.shorts-blocked, body.shorts-blocked) ytd-reel-shelf-renderer,
+:is(html.shorts-blocked, body.shorts-blocked) ytm-reel-shelf-renderer,
+:is(html.shorts-blocked, body.shorts-blocked) ytd-rich-shelf-renderer[is-shorts],
+:is(html.shorts-blocked, body.shorts-blocked) ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+:is(html.shorts-blocked, body.shorts-blocked) ytd-rich-section-renderer:has(a[href*="/shorts/"]),
+:is(html.shorts-blocked, body.shorts-blocked) ytd-shelf-renderer:has(a[href*="/shorts/"]),
+:is(html.shorts-blocked, body.shorts-blocked) ytd-horizontal-card-list-renderer:has(a[href*="/shorts/"]),
+:is(html.shorts-blocked, body.shorts-blocked) grid-shelf-view-model:has(a[href*="/shorts/"]) {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+:is(html.shorts-blocked, body.shorts-blocked) ytd-video-renderer:has(a[href*="/shorts/"]),
+:is(html.shorts-blocked, body.shorts-blocked) ytd-compact-video-renderer:has(a[href*="/shorts/"]),
+:is(html.shorts-blocked, body.shorts-blocked) ytd-grid-video-renderer:has(a[href*="/shorts/"]),
+:is(html.shorts-blocked, body.shorts-blocked) ytd-rich-item-renderer:has(a[href*="/shorts/"]),
+:is(html.shorts-blocked, body.shorts-blocked) ytd-rich-grid-media:has(a[href*="/shorts/"]),
+:is(html.shorts-blocked, body.shorts-blocked) ytd-reel-item-renderer,
+:is(html.shorts-blocked, body.shorts-blocked) ytd-reel-video-renderer,
+:is(html.shorts-blocked, body.shorts-blocked) yt-lockup-view-model:has(a[href*="/shorts/"]),
+:is(html.shorts-blocked, body.shorts-blocked) ytm-shorts-lockup-view-model,
+:is(html.shorts-blocked, body.shorts-blocked) grid-video-renderer:has(a[href*="/shorts/"]),
+:is(html.shorts-blocked, body.shorts-blocked) video-renderer:has(a[href*="/shorts/"]),
+:is(html.shorts-blocked, body.shorts-blocked) reel-item-renderer {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+:is(html.shorts-blocked, body.shorts-blocked) ytd-guide-entry-renderer:has(a[href*="/shorts"]),
+:is(html.shorts-blocked, body.shorts-blocked) ytd-mini-guide-entry-renderer:has(a[href*="/shorts"]),
+:is(html.shorts-blocked, body.shorts-blocked) ytd-pivot-bar-item-renderer:has(a[href*="/shorts"]),
+:is(html.shorts-blocked, body.shorts-blocked) tp-yt-paper-item:has(a[href*="/shorts"]) {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+:is(html.cards-blocked, body.cards-blocked) .ytp-ce-element,
+:is(html.cards-blocked, body.cards-blocked) .iv-branding,
+:is(html.cards-blocked, body.cards-blocked) .ytp-cards-teaser,
+:is(html.cards-blocked, body.cards-blocked) .ytp-cards-button,
+:is(html.cards-blocked, body.cards-blocked) .ytp-suggested-action,
+:is(html.cards-blocked, body.cards-blocked) .ytp-ce-covering-overlay,
+:is(html.cards-blocked, body.cards-blocked) .ytp-ce-hide-show-button,
+:is(html.cards-blocked, body.cards-blocked) .ytp-ce-hide-button,
+:is(html.cards-blocked, body.cards-blocked) button.ytp-ce-element-show,
+:is(html.cards-blocked, body.cards-blocked) button.ytp-cards-button-icon {
+    display: none !important;
+    visibility: hidden !important;
+}

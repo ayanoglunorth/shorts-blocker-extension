@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shorts Blocker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="../assets/icon48.png" alt="Logo" class="logo">
+      <div class="header-text">
+        <h1>Shorts Blocker</h1>
+        <span class="status-badge">Aktif</span>
+      </div>
+    </div>
+    <div class="content">
+      <div class="setting-item">
+        <div class="setting-info">
+          <span class="setting-title" id="shorts-status-text">Shorts Gizle</span>
+          <p class="description">YouTube Shorts içeriklerini gizler.</p>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggle-shorts" checked>
+          <span class="slider round"></span>
+        </label>
+      </div>
+      <div class="setting-divider"></div>
+      <div class="setting-item">
+        <div class="setting-info">
+          <span class="setting-title" id="cards-status-text">Kartlar & Logolar</span>
+          <p class="description">Video sonundaki kartları ve kanal logolarını gizler.</p>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggle-cards" checked>
+          <span class="slider round"></span>
+        </label>
+      </div>
+    </div>
+    <div class="footer">
+      <p>v1.1.0 • Ayanoglu</p>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

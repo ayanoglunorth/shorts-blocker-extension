@@ -1,0 +1,27 @@
+{
+  "name": "shorts-blocker-extension",
+  "version": "1.1.0",
+  "description": "A privacy-focused Manifest V3 extension that hides YouTube Shorts and optional player overlays.",
+  "scripts": {
+    "build": "node build.js",
+    "check": "node --check build.js && node --check popup/popup.js && node --check content/logic.js"
+  },
+  "author": "Ayanoglu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayanoglunorth/shorts-blocker-extension.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ayanoglunorth/shorts-blocker-extension/issues"
+  },
+  "homepage": "https://github.com/ayanoglunorth/shorts-blocker-extension#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "clean-css": "^5.3.3",
+    "fs-extra": "^11.4.0",
+    "terser": "^5.50.0"
+  }
+}
